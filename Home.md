@@ -1,7 +1,9 @@
 <!-- TOC START min:1 max:3 link:true update:true -->
   - [Term and Roles](#term-and-roles)
-  - [Flow of startup](#flow-of-startup)
+  - [Specs](#specs)
   - [Narrow query](#narrow-query)
+  - [narrow-ui overview](#narrow-ui-overview)
+  - [Control bar](#control-bar)
   - [Built-in provider](#built-in-provider)
     - [`scan`](#scan)
     - [`search`](#search)
@@ -17,10 +19,27 @@
 <!-- TOC END -->
 ## Term and Roles
 
-- `narrow-editor` or `narrow-ui`: handles user input and update item list.
 - `narrow-provider`: Provide items to narrow and action to jump to item selected.
+- `narrow-ui`: in most case, it means `narrow-editor`.
+  - handles user input and update item list.
+  - manage `narrow-editor` and `control-bar`, syntax highlight grammar.
+- `narrow-editor`: text-editor where items are rendered and where you input narrow-query.
 
-## Flow of startup
+## Specs
+
+- Provider provides items( collection of item ).
+- Basically all provider has to provide item which is openable as text file.
+  - e.g. Executing command by narrowing command list by `narrow-ui` is **out of scope** of `narrow`.
+  - Item has to have `point` field.
+  - If provider is **not** bound to single file, item also must have `filePath` field.
+- Two kind of provider
+  - boundToSingleFile provider: e.g. `scan`, `fold`, `symbols`.
+  - Not boundToSingleFile provider: e.g. `search`, `atom-scan`, `git-diff-all`. Shows project and file header.
+- Provider have corresponding, dedicated `narrow-ui`, in other word `narrow-ui` is not shared by multiple provider.
+- `narrow-ui` is always **bound** to current active editor.
+  - And sync cursor position of active-editor with items on `narrow-editor`.
+
+#### Flow of startup
 
 1. User invoke `narrow:scan`
 2. Instantiate `Scan` provider and instantiate `Ui` to use for this provider.
@@ -41,6 +60,15 @@ Text you input on first line of `narrow-editor`.
   - Can override global setting on each provider if you want.
 - See also this issue
   - [Query expressiveness](https://github.com/t9md/atom-narrow/issues/50)
+
+
+## narrow-ui overview
+
+![overview](https://raw.githubusercontent.com/t9md/t9md/45e8b52a2fbe8a9d47a2f2d30e8f755f5d5cba25/img/atom-narrow/narrow-overview.png)
+
+## Control bar
+
+![control-bar](https://raw.githubusercontent.com/t9md/t9md/9d2b606d56f7aa88565821b60df45adc9207b245/img/atom-narrow/provider-panel.png)
 
 ## Built-in provider
 
