@@ -15,6 +15,7 @@
     - [`symbols`](#symbols)
     - [`project-symbols`](#project-symbols)
     - [`linter`](#linter)
+  - [Provider specific configuration](#provider-specific-configuration)
 
 <!-- TOC END -->
 ## Term and Roles
@@ -60,7 +61,6 @@ Text you input on first line of `narrow-editor`.
   - Can override global setting on each provider if you want.
 - See also this issue
   - [Query expressiveness](https://github.com/t9md/atom-narrow/issues/50)
-
 
 ## narrow-ui overview
 
@@ -121,3 +121,36 @@ Text you input on first line of `narrow-editor`.
 ### `linter`
 
 - Use message provided by [linter](https://atom.io/packages/linter) package.
+
+## Provider specific configuration
+
+- `directionToOpen`:
+  - Possible value and short descriptions are here.
+    - `inherit`: pick global setting.
+    - `right`: default, no behavior change
+    - `right:never-use-previous-adjacent-pane`: don't use previous adjacent pane( use only **next** adjacent )
+    - `right:always-new-pane`:
+    - `down`:
+    - `down:never-use-previous-adjacent-pane`:
+    - `down:always-new-pane`:
+- `caseSensitivityForNarrowQuery`:
+- `negateNarrowQueryByEndingExclamation`:
+  - When `true`, `foo!` means "not matching foo" as like `!foo` means that.
+  - Only `select-files` provider enabled by default. ( To exclude `md` file by `md!`).
+    - This is better than `!md` keystroke.
+    - Since user can **confirm** which files are excluded.
+    - At the timing when query become `md` and before adding ending `!`.
+- `autoPreview`:
+  - When you move cursor on `narrow-editor`, item under cursor is automatically opened to preview.
+- `autoPreviewOnQueryChange`:
+  - When you input query and items on `narrow-editor` re-rendered, auto-preview first item.
+- `closeOnConfirm`:
+  - When `true`, close `narrow-editor` on confirmed by `enter`.
+  - Set to `false` if you want keep `narrow-editor` open after confirmation.
+    - Or you can use `narrow-ui:confirm-keep-open` as alternative.
+- `revealOnStartCondition`:
+  - Reveal closest item at startup.
+  - Value can be
+    - `never`: Never reveal
+    - `always`: Always try to reveal
+    - `on-input`: Reveal when initial query was provided via `-by-current-word` commands.
