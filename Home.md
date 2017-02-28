@@ -53,6 +53,13 @@
 - Provider have corresponding, dedicated `narrow-ui`, in other word `narrow-ui` is not shared by multiple provider.
 - `narrow-ui` is always **bound** to current active editor.
   - And sync cursor position of active-editor with items on `narrow-editor`.
+- `narrow-editor` must be **normal** text-editor.
+  - To edit and move cursor exactly same manner as other text-editor.
+  - e.g. Must be abled to use [vim-mode-plus](https://atom.io/packages/vim-mode-plus) in `narrow-editor`.
+  - I tried different approaches multiple times and failed.
+    - https://github.com/t9md/atom-narrow/pull/89
+    - https://github.com/t9md/atom-narrow/pull/133
+  - Now learned this "must be **normal** text editor" is most prioritized from UX standpoint.
 
 #### Flow of startup
 
@@ -153,9 +160,12 @@
   - When `true`, close `narrow-editor` on confirmed by `enter`.
   - Set to `false` if you want keep `narrow-editor` open after confirmation.
     - Or you can use `narrow-ui:confirm-keep-open` as alternative.
-- `revealOnStartCondition`:
-  - Reveal closest item at startup.
+- `revealOnStartCondition`: Reveal closest item at startup.
   - Value can be
     - `never`: Never reveal
     - `always`: Always try to reveal
     - `on-input`: Reveal when initial query was provided via `-by-current-word` commands.
+  - Each provider have different default value( opinionated ). So no global default.
+    - Basic strategy to choose default value is below.
+      - boundToSingleFile provider( `scan`, `fold`, `symbols` ) have `on-input` default
+      - Other have `always` default( `search`, `atom-scan`, `git-diff-all` ).
