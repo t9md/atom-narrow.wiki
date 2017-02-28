@@ -1,9 +1,9 @@
 <!-- TOC START min:1 max:3 link:true update:true -->
   - [Term and Roles](#term-and-roles)
   - [Specs](#specs)
-  - [Narrow query](#narrow-query)
   - [narrow-ui overview](#narrow-ui-overview)
   - [Control bar](#control-bar)
+  - [Narrow query](#narrow-query)
   - [Built-in provider](#built-in-provider)
     - [`scan`](#scan)
     - [`search`](#search)
@@ -46,12 +46,19 @@
 2. Instantiate `Scan` provider and instantiate `Ui` to use for this provider.
 3. Open `narrow-editor`( `Ui` hold `narrow-editor` and `control-bar` etc..).
 
+## narrow-ui overview
+
+![overview](https://raw.githubusercontent.com/t9md/t9md/45e8b52a2fbe8a9d47a2f2d30e8f755f5d5cba25/img/atom-narrow/narrow-overview.png)
+
+## Control bar
+
+![control-bar](https://raw.githubusercontent.com/t9md/t9md/9d2b606d56f7aa88565821b60df45adc9207b245/img/atom-narrow/provider-panel.png)
+
 ## Narrow query
 
-Text you input on first line of `narrow-editor`.
-
-- Items in `narrow-editor` are filtered by query.
-- Basically query is mached as-is( No regular expression support currently ).
+- Used to filter items on `narrow-editor`.
+- You can input query on first line of `narrow-editor`.
+- Basically query is matched as-is( No regular expression support currently ).
 - Can chain multiple query separating by `whilte-space`.
   - e.g. `foo bar` means, select items matches `foo` **and** `bar`.
 - `*` is treated as **wildcard**, internally converted to `.*` regular expression.
@@ -61,14 +68,6 @@ Text you input on first line of `narrow-editor`.
   - Can override global setting on each provider if you want.
 - See also this issue
   - [Query expressiveness](https://github.com/t9md/atom-narrow/issues/50)
-
-## narrow-ui overview
-
-![overview](https://raw.githubusercontent.com/t9md/t9md/45e8b52a2fbe8a9d47a2f2d30e8f755f5d5cba25/img/atom-narrow/narrow-overview.png)
-
-## Control bar
-
-![control-bar](https://raw.githubusercontent.com/t9md/t9md/9d2b606d56f7aa88565821b60df45adc9207b245/img/atom-narrow/provider-panel.png)
 
 ## Built-in provider
 
