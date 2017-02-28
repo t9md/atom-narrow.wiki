@@ -44,7 +44,12 @@
   - If provider is **not** bound to single file, item also must have `filePath` field.
 - Two kind of provider
   - boundToSingleFile provider: e.g. `scan`, `fold`, `symbols`.
-  - Not boundToSingleFile provider: e.g. `search`, `atom-scan`, `git-diff-all`. Shows project and file header.
+    - Not show project and file header( since all items are from single file ).
+    - Basically, this provider can detect non-saved change, and refresh items on did change buffer content.
+      - `symbols` provider is exceptional, cannot detect change, need to **save** to make items up-to-date.
+  - Not boundToSingleFile provider: e.g. `search`, `atom-scan`, `git-diff-all`.
+    - Shows project and file header.
+    - Basically, this provider can not detect non-saved change, and refresh items on buffer saved.
 - Provider have corresponding, dedicated `narrow-ui`, in other word `narrow-ui` is not shared by multiple provider.
 - `narrow-ui` is always **bound** to current active editor.
   - And sync cursor position of active-editor with items on `narrow-editor`.
