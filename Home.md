@@ -1,8 +1,8 @@
 <!-- TOC START min:1 max:3 link:true update:true -->
-  - [Term and Roles](#term-and-roles)
-  - [Specs](#specs)
   - [narrow-ui overview](#narrow-ui-overview)
   - [Control bar](#control-bar)
+  - [Term and Roles](#term-and-roles)
+  - [Specs](#specs)
   - [Narrow query](#narrow-query)
   - [Built-in provider](#built-in-provider)
     - [`scan`](#scan)
@@ -18,6 +18,15 @@
   - [Provider specific configuration](#provider-specific-configuration)
 
 <!-- TOC END -->
+
+## narrow-ui overview
+
+![overview](https://raw.githubusercontent.com/t9md/t9md/45e8b52a2fbe8a9d47a2f2d30e8f755f5d5cba25/img/atom-narrow/narrow-overview.png)
+
+## Control bar
+
+![control-bar](https://raw.githubusercontent.com/t9md/t9md/9d2b606d56f7aa88565821b60df45adc9207b245/img/atom-narrow/provider-panel.png)
+
 ## Term and Roles
 
 - `narrow-provider`: Provide items to narrow and action to jump to item selected.
@@ -45,14 +54,6 @@
 1. User invoke `narrow:scan`
 2. Instantiate `Scan` provider and instantiate `Ui` to use for this provider.
 3. Open `narrow-editor`( `Ui` hold `narrow-editor` and `control-bar` etc..).
-
-## narrow-ui overview
-
-![overview](https://raw.githubusercontent.com/t9md/t9md/45e8b52a2fbe8a9d47a2f2d30e8f755f5d5cba25/img/atom-narrow/narrow-overview.png)
-
-## Control bar
-
-![control-bar](https://raw.githubusercontent.com/t9md/t9md/9d2b606d56f7aa88565821b60df45adc9207b245/img/atom-narrow/provider-panel.png)
 
 ## Narrow query
 
