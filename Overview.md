@@ -1,11 +1,11 @@
 <!-- TOC START min:1 max:3 link:true update:true -->
-- [narrow-ui and active-editor](#narrow-ui-and-active-editor)
+- [active-editor and narrow-editor](#active-editor-and-narrow-editor)
 - [Control bar](#control-bar)
 - [Term and Roles](#term-and-roles)
 
 <!-- TOC END -->
 
-# narrow-ui and active-editor
+# active-editor and narrow-editor
 
 ![overview](https://raw.githubusercontent.com/t9md/t9md/1654820b1f064aa11e087c7b3c1d6ce14ab03449/img/atom-narrow/overview.png)
 
