@@ -1,23 +1,27 @@
 <!-- TOC START min:1 max:3 link:true update:true -->
+- [Overview](#overview)
   - [narrow-ui overview](#narrow-ui-overview)
   - [Control bar](#control-bar)
   - [Term and Roles](#term-and-roles)
-  - [Specs](#specs)
-  - [Narrow query](#narrow-query)
-  - [Built-in provider](#built-in-provider)
-    - [`scan`](#scan)
-    - [`search`](#search)
-    - [`atom-scan`](#atom-scan)
-    - [`fold`](#fold)
-    - [`git-diff`](#git-diff)
-    - [`git-diff-all`](#git-diff-all)
-    - [`bookmarks`](#bookmarks)
-    - [`symbols`](#symbols)
-    - [`project-symbols`](#project-symbols)
-    - [`linter`](#linter)
-  - [Provider specific configuration](#provider-specific-configuration)
+- [Specs](#specs)
+  - [Flow of startup](#flow-of-startup)
+- [Narrow query](#narrow-query)
+- [Built-in provider](#built-in-provider)
+  - [`scan`](#scan)
+  - [`search`](#search)
+  - [`atom-scan`](#atom-scan)
+  - [`fold`](#fold)
+  - [`git-diff`](#git-diff)
+  - [`git-diff-all`](#git-diff-all)
+  - [`bookmarks`](#bookmarks)
+  - [`symbols`](#symbols)
+  - [`project-symbols`](#project-symbols)
+  - [`linter`](#linter)
+- [Provider specific configuration](#provider-specific-configuration)
 
 <!-- TOC END -->
+
+# Overview
 
 ## narrow-ui overview
 
@@ -35,7 +39,7 @@
   - manage `narrow-editor` and `control-bar`, syntax highlight grammar.
 - `narrow-editor`: text-editor where items are rendered and where you input narrow-query.
 
-## Specs
+# Specs
 
 - Provider provides items( collection of item ).
 - Basically all provider has to provide item which is openable as text file.
@@ -61,13 +65,13 @@
     - https://github.com/t9md/atom-narrow/pull/133
   - Now learned this "must be **normal** text editor" is most prioritized from UX standpoint.
 
-#### Flow of startup
+## Flow of startup
 
 1. User invoke `narrow:scan`
 2. Instantiate `Scan` provider and instantiate `Ui` to use for this provider.
 3. Open `narrow-editor`( `Ui` hold `narrow-editor` and `control-bar` etc..).
 
-## Narrow query
+# Narrow query
 
 - Used to filter items on `narrow-editor`.
 - You can input query on first line of `narrow-editor`.
@@ -84,59 +88,59 @@
 - See also this issue
   - [Query expressiveness](https://github.com/t9md/atom-narrow/issues/50)
 
-## Built-in provider
+# Built-in provider
 
-### `scan`
+## `scan`
 
 - Scan current editor( use `editor.scan` under the hood )
 - It use first narrow query as search term( first word separated by white-spaces on query text ).
 - Rest of include and exclude(`!` starting word) queries are treated as normal filter query.
 - To make this exceptional query handling obvious by eye, use different syntax grammar highlight for first query(= scan term).
 
-### `search`
+## `search`
 
 - Search by `ag`( you need to install `ag` by yourself).
 - Need to install [ag](https://github.com/ggreer/the_silver_searcher) by yourself.
 
-### `atom-scan`
+## `atom-scan`
 
 - Similar to `search` but use Atom's `atom.workspace.scan`.
 
-### `fold`
+## `fold`
 
 - Provide fold-starting rows as item.
 - Can change fold level to show up on `narrow-editor` by
   - `narrow-ui:fold:increase-fold-level`
   - `narrow-ui:fold:decrease-fold-level`
 
-### `git-diff`
+## `git-diff`
 
 - Show `git-diff` for current active-editor. Info source is core `git-diff` package.
 
-### `git-diff-all`
+## `git-diff-all`
 
 - Show all modified state file across project.
 - If you are comfortable with this provider, you don't need `git-diff` at all( like me ).
 
-### `bookmarks`
+## `bookmarks`
 
 - Info source is core `bookmarks` package
 - This is toy, I don't use `bookmarks` feature heavily.
 
-### `symbols`
+## `symbols`
 
 - Provide symbols for current file.
 - Useful to quick previewing function definition on same file.
 
-### `project-symbols`
+## `project-symbols`
 
 - Provide project-wide symbols information by reading `tags` file.
 
-### `linter`
+## `linter`
 
 - Use message provided by [linter](https://atom.io/packages/linter) package.
 
-## Provider specific configuration
+# Provider specific configuration
 
 - `directionToOpen`:
   - Possible value and short descriptions are here.
