@@ -1,10 +1,10 @@
 <!-- TOC START min:1 max:3 link:true update:true -->
-- [Spec](#spec)
-  - [Flow of startup](#flow-of-startup)
+- [Overview](#overview)
+- [Startup flow](#startup-flow)
 
 <!-- TOC END -->
 
-# Spec
+# Overview
 
 - Provider provides items( collection of item ).
 - Basically all provider has to provide item which is openable as text file.
@@ -30,7 +30,7 @@
     - https://github.com/t9md/atom-narrow/pull/133
   - Now learned this "must be **normal** text editor" is most prioritized from UX standpoint.
 
-## Flow of startup
+# Startup flow
 
 1. User invoke `narrow:scan`
 2. Instantiate Scan provider and instantiate Ui to use for this provider.

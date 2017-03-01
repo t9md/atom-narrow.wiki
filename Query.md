@@ -1,5 +1,3 @@
-# Query
-
 - Used to filter items on `narrow-editor`.
 - You can input query on first line of `narrow-editor`.
 - Basically query is matched as-is( No regular expression support currently ).
