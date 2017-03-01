@@ -1,3 +1,28 @@
+<!-- TOC START min:1 max:3 link:true update:true -->
+- [Built-in provider](#built-in-provider)
+  - [`scan`](#scan)
+  - [`search`](#search)
+  - [`atom-scan`](#atom-scan)
+  - [`fold`](#fold)
+  - [`git-diff`](#git-diff)
+  - [`git-diff-all`](#git-diff-all)
+  - [`bookmarks`](#bookmarks)
+  - [`symbols`](#symbols)
+  - [`project-symbols`](#project-symbols)
+  - [`linter`](#linter)
+  - [`select-files`](#select-files)
+- [Provider specific configuration](#provider-specific-configuration)
+  - [`directionToOpen`](#directiontoopen)
+  - [`caseSensitivityForNarrowQuery`](#casesensitivityfornarrowquery)
+  - [`negateNarrowQueryByEndingExclamation`](#negatenarrowquerybyendingexclamation)
+  - [`autoPreview`](#autopreview)
+  - [`autoPreviewOnQueryChange`](#autopreviewonquerychange)
+  - [`closeOnConfirm`](#closeonconfirm)
+  - [`revealOnStartCondition`](#revealonstartcondition)
+
+<!-- TOC END -->
+
+
 # Built-in provider
 
 ## `scan`
