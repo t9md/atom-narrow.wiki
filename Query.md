@@ -10,5 +10,4 @@
   - If config `negateNarrowQueryByEndingExclamation` set to `true`, you can also use `foo!`.
 - Query case sensitivity is configurable with config `caseSensitivityForNarrowQuery`.
   - Can override global setting on each provider if you want.
-- See also this issue
-  - [Query expressiveness](https://github.com/t9md/atom-narrow/issues/50)
+- See also [Query expressiveness](https://github.com/t9md/atom-narrow/issues/50).
