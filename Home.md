@@ -75,7 +75,9 @@
 - Can chain multiple query separating by `whilte-space`.
   - e.g. `foo bar` means, select items matches `foo` **and** `bar`.
 - `*` is treated as **wildcard**, internally converted to `.*` regular expression.
-- `!` is treated as **nagate**, `!foo` means 'not matching `foo`'.
+  - To search `*` itself, use `*` solely separate it by space.
+  - Or use double `**`. ( e.g. To match to string `*hello` use `**hello` as query).
+- `!` is treated as **negate**, `!foo` means 'not matching `foo`'.
   - If config `negateNarrowQueryByEndingExclamation` set to `true`, you can also use `foo!`.
 - Query case sensitivity is configurable with config `caseSensitivityForNarrowQuery`.
   - Can override global setting on each provider if you want.
