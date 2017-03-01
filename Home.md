@@ -17,6 +17,7 @@
   - [`symbols`](#symbols)
   - [`project-symbols`](#project-symbols)
   - [`linter`](#linter)
+  - [`select-filese`](#select-filese)
 - [Provider specific configuration](#provider-specific-configuration)
   - [`directionToOpen`](#directiontoopen)
   - [`caseSensitivityForNarrowQuery`](#casesensitivityfornarrowquery)
@@ -27,6 +28,7 @@
   - [`revealOnStartCondition`](#revealonstartcondition)
 
 <!-- TOC END -->
+
 
 # Overview
 
@@ -99,6 +101,7 @@
 
 ## `scan`
 
+
 - Scan current editor( use `editor.scan` under the hood )
 - It use first narrow query as search term( first word separated by white-spaces on query text ).
 - Rest of include and exclude(`!` starting word) queries are treated as normal filter query.
@@ -106,14 +109,20 @@
 
 ## `search`
 
+![search](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-search.gif)
+
 - Search by `ag`( you need to install `ag` by yourself).
 - Need to install [ag](https://github.com/ggreer/the_silver_searcher) by yourself.
 
 ## `atom-scan`
 
+![atom-scan](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-atom-scan.gif)
+
 - Similar to `search` but use Atom's `atom.workspace.scan`.
 
 ## `fold`
+
+![fold](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-fold.gif)
 
 - Provide fold-starting rows as item.
 - Can change fold level to show up on `narrow-editor` by
@@ -122,9 +131,13 @@
 
 ## `git-diff`
 
+![git-diff](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-git-diff.gif)
+
 - Show `git-diff` for current active-editor. Info source is core `git-diff` package.
 
 ## `git-diff-all`
+
+![git-diff-all](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-git-diff-all.gif)
 
 - Show all modified state file across project.
 - If you are comfortable with this provider, you don't need `git-diff` at all( like me ).
@@ -141,11 +154,23 @@
 
 ## `project-symbols`
 
+![project-symbols](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-project-symbols.gif)
+
 - Provide project-wide symbols information by reading `tags` file.
 
 ## `linter`
 
+![linter](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-linter.gif)
+
 - Use message provided by [linter](https://atom.io/packages/linter) package.
+
+## `select-filese`
+
+![select-files](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-select-files.gif)
+
+- This is META provider used to select files for other provider.
+- Can start from clicking folder icon at control-bar.
+- Available for provider which is not boundToSingleFile( e.g. `search`, `atom-scan` ).
 
 # Provider specific configuration
 
