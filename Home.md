@@ -188,12 +188,11 @@
 
 Reveal closest item at startup.
 
-Value can be
-- `never`: Never reveal
-- `always`: Always try to reveal
-- `on-input`: Reveal when initial query was provided via `-by-current-word` commands.
-
+- Value can be
+  - `never`: Never reveal
+  - `always`: Always try to reveal
+  - `on-input`: Reveal when initial query was provided via `-by-current-word` commands.
 - Each provider have different default value( opinionated ). So no global default.
-- Basic strategy to choose default value is below.
-  - boundToSingleFile provider( `scan`, `fold`, `symbols` ) have `on-input` default
-  - Other have `always` default( `search`, `atom-scan`, `git-diff-all` ).
+  - Basic strategy to choose default value is below.
+    - boundToSingleFile provider( `scan`, `fold`, `symbols` ) have `on-input` default
+    - Other have `always` default( `search`, `atom-scan`, `git-diff-all` ).
