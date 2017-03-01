@@ -170,7 +170,7 @@
 
 - Use message provided by [linter](https://atom.io/packages/linter) package.
 
-## `select-filese`
+## `select-files`
 
 ![select-files](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-select-files.gif)
 
