@@ -102,6 +102,8 @@
 ## `scan`
 
 
+![scan](https://raw.githubusercontent.com/t9md/t9md/cdc34f614b268515ed2daa41273c1af3710a5ae2/img/atom-narrow/provider-scan.gif)
+
 - Scan current editor( use `editor.scan` under the hood )
 - It use first narrow query as search term( first word separated by white-spaces on query text ).
 - Rest of include and exclude(`!` starting word) queries are treated as normal filter query.
@@ -109,14 +111,14 @@
 
 ## `search`
 
-![search](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-search.gif)
+![search](https://raw.githubusercontent.com/t9md/t9md/7bdb1df52193d2a2fede2d3d5ab381afa7e3aa89/img/atom-narrow/provider-search.gif)
 
 - Search by `ag`( you need to install `ag` by yourself).
 - Need to install [ag](https://github.com/ggreer/the_silver_searcher) by yourself.
 
 ## `atom-scan`
 
-![atom-scan](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-atom-scan.gif)
+![atom-scan](https://raw.githubusercontent.com/t9md/t9md/cdc34f614b268515ed2daa41273c1af3710a5ae2/img/atom-narrow/provider-atom-scan.gif)
 
 - Similar to `search` but use Atom's `atom.workspace.scan`.
 
@@ -144,10 +146,14 @@
 
 ## `bookmarks`
 
+![boorkmarks](https://raw.githubusercontent.com/t9md/t9md/cdc34f614b268515ed2daa41273c1af3710a5ae2/img/atom-narrow/provider-bookmarks.gif)
+
 - Info source is core `bookmarks` package
 - This is toy, I don't use `bookmarks` feature heavily.
 
 ## `symbols`
+
+![symbols](https://raw.githubusercontent.com/t9md/t9md/cdc34f614b268515ed2daa41273c1af3710a5ae2/img/atom-narrow/provider-symbols.gif)
 
 - Provide symbols for current file.
 - Useful to quick previewing function definition on same file.
