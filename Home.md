@@ -1,6 +1,6 @@
 <!-- TOC START min:1 max:3 link:true update:true -->
 - [Overview](#overview)
-  - [narrow-ui overview](#narrow-ui-overview)
+  - [narrow-ui](#narrow-ui)
   - [Control bar](#control-bar)
   - [Term and Roles](#term-and-roles)
 - [Specs](#specs)
@@ -30,13 +30,13 @@
 
 # Overview
 
-## narrow-ui overview
+## narrow-ui
 
 ![overview](https://raw.githubusercontent.com/t9md/t9md/45e8b52a2fbe8a9d47a2f2d30e8f755f5d5cba25/img/atom-narrow/narrow-overview.png)
 
 ## Control bar
 
-![control-bar](https://raw.githubusercontent.com/t9md/t9md/9d2b606d56f7aa88565821b60df45adc9207b245/img/atom-narrow/provider-panel.png)
+![control-bar](https://raw.githubusercontent.com/t9md/t9md/37f70896cb383f455f7a18a04d559e8adb05502c/img/atom-narrow/control-bar.png)
 
 ## Term and Roles
 
