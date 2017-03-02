@@ -1,4 +1,5 @@
 - [[Overview]]
-- [[Provider]]
-- [[Spec]]
+- [[ProviderShowCases]]
+- [[ProviderConfig]]
 - [[Query]]
+- [[Spec]]
