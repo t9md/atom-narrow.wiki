@@ -1,5 +1,5 @@
 - [[Overview]]
-- [[ProviderShowCases]]
+- [[Provider]]
 - [[ProviderConfig]]
 - [[Query]]
 - [[Spec]]
