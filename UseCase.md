@@ -11,6 +11,8 @@
 
 # Remove unused function.
 
+![remove-unused-function-long](https://github.com/t9md/t9md/blob/983e5b5e687e3327bb0b45fe177fa1168e77adaa/img/atom-narrow/usecase-narrow-unused-removal-practical.gif)
+
 # Quick previewing
 
 Provider: `search`, `scan`, `symbols`
