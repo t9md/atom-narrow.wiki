@@ -25,11 +25,9 @@ You don't have to use your brain, just repeat following steps.
 
 ![quick-preview](https://raw.githubusercontent.com/t9md/t9md/51ce79070920020fcc044c381f8adf8a7ba03bbb/img/atom-narrow/usecase/quick-preview-by-scan.gif)
 
-Provider: `search`, `scan`, `symbols`
-
-1. Start `narrow:scan` and input query.
-2. Auto preview first matching line.
-3. Closing `narrow-editor` recover original cursor position/screen-top/fold.
+1. Start `narrow:scan-by-current-word`.
+2. Check how that term is used in current file.
+3. Closing `narrow-editor` by `ctrl-g` recover original cursor position/screen-top/fold.
 
 # Direct edit multiple line
 
