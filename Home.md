@@ -2,4 +2,5 @@
 - [[Provider]]
 - [[ProviderConfig]]
 - [[Query]]
+- [[UseCase]]
 - [[Spec]]
