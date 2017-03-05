@@ -88,6 +88,6 @@
 
 ![select-files](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-select-files.gif)
 
-- This is META provider used to select files for other provider.
+- This is provider for other provider which is used to select files.
 - Can start from clicking folder icon at control-bar.
 - Available for provider which is not boundToSingleFile( e.g. `search`, `atom-scan` ).

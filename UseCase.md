@@ -15,6 +15,8 @@
 
 # Quick previewing
 
+![quick-preview](https://raw.githubusercontent.com/t9md/t9md/51ce79070920020fcc044c381f8adf8a7ba03bbb/img/atom-narrow/usecase/quick-preview-by-scan.gif)
+
 Provider: `search`, `scan`, `symbols`
 
 1. Start `narrow:scan` and input query.
@@ -24,6 +26,8 @@ Provider: `search`, `scan`, `symbols`
 # Direct edit multiple line
 
 Provider: `scan`, `search`, `atom-scan`
+
+![direct-edit-by-scan](https://raw.githubusercontent.com/t9md/t9md/51ce79070920020fcc044c381f8adf8a7ba03bbb/img/atom-narrow/usecase/direct-edit-by-scan.gif)
 
 1. Start `narrow:scan` and input query.
 2. Move to item area, and edit-it.
@@ -43,6 +47,8 @@ Provider: `scan`, `search`, `atom-scan`
 
 # As minimap-like
 
+![minimap-like](https://raw.githubusercontent.com/t9md/t9md/51ce79070920020fcc044c381f8adf8a7ba03bbb/img/atom-narrow/usecase/minimap-like.gif)
+
 1. Open `narrow:fold` or `narrow:symbols`
 2. Move this narrow-editor to rightmost or leftmost position in workspace, so that you can see it in comfortable place.
 3. Each time you focused to different file, `symbols`(or `fold`) items are updated.
@@ -53,6 +59,8 @@ Provider: `scan`, `search`, `atom-scan`
   - In this case, narrowing by `initialize` query, show only `initialize` functions in the items.
 
 # As TODO list
+
+![search-FIXME](https://raw.githubusercontent.com/t9md/t9md/51ce79070920020fcc044c381f8adf8a7ba03bbb/img/atom-narrow/usecase/search-FIXME.gif)
 
 1. Place cursor the `[TODO]` or `[FIXME]` keyword, then open `narrow:search-by-current-word`.
 2. Confirm first matching item, now focus is on original-pane.
@@ -70,7 +78,9 @@ You can concentrate updating code and save then move to next by `next-item`(`ctr
 
 # As TOC( table-of-content )
 
-Of course, clickable, narrowable.
+![toc](https://raw.githubusercontent.com/t9md/t9md/b26b80b04b3f26d491918d110095402ba38d2294/img/atom-narrow/usecase/markdown-toc.gif)
+
+Open Of course, clickable, narrowable.
 
 1. Open `narrow:symbols`, `narrow:search`, `narrow:fold`, narrow item by query if necessary.
 2. Click item listed cause auto-preview.
