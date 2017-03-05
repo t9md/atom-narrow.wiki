@@ -19,8 +19,7 @@ You don't have to use your brain, just repeat following steps.
 1. search
 2. remove unused function and save
 3. hit `tab`( `narrow:next-item` ).
-4. repeat until items on `narrow-editor` get emptied.
-
+4. repeat step 1-3 until items on `narrow-editor` get emptied.
 
 # Quick previewing
 
