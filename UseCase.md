@@ -11,7 +11,16 @@
 
 # Remove unused function.
 
-![remove-unused-function-long](https://github.com/t9md/t9md/blob/983e5b5e687e3327bb0b45fe177fa1168e77adaa/img/atom-narrow/usecase-narrow-unused-removal-practical.gif)
+![remove-unused-function](https://raw.githubusercontent.com/t9md/t9md/0be71a72e30c7ddca767bf9905365285ab0e442e/img/atom-narrow/usecase/remove-unused-function.gif)
+
+By `search` whole projects, you can remove unused functions with confidence.  
+You don't have to use your brain, just repeat following steps.  
+
+1. search
+2. remove unused function and save
+3. hit `tab`( `narrow:next-item` ).
+4. repeat until items on `narrow-editor` get emptied.
+
 
 # Quick previewing
 
