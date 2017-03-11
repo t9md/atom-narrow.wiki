@@ -34,8 +34,11 @@
 - Query: `aaa|bbb` matches items include `aaa` **OR** `bbb`.
 - Query: `a|b|c d` means, matches items ((`a` OR `b` OR `c`) AND `d`).
   - General rule: `|` is treated as `OR`, white-space is always treated as `AND`.
+- Limitation: You can NOT use `!`( negate ) expression in each segment.
+  - `!a|b` is evaluated as `!(a|b)`, means "matches items include neither `a` nor `b`."
+  - `!a|!b` is evaluated as `!(a|!b)`, `!` in `!b` is not evaluated as negate( which is not what you expect ).
 - Exception: When query starts or ends with `|` char, `|` is **NOT** evaluated as `OR`.
-  - e.g. `|a`, `a|`, `|a|b` , `a|b|`, `|a|b|`, all searched as-is(literally), `|` is **not** evaluated as `OR`.
+  - e.g. `|`, `||`, `|a`, `a|`, `|a|b` , `a|b|`, `|a|b|`, all searched as-is(literally), `|` is **not** evaluated as `OR`.
 
 # Case sensitivity
 
