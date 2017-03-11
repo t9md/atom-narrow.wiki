@@ -20,6 +20,10 @@
   - e.g. `foo bar` means, select items matches `foo` **and** `bar`.
 - See also [Query expressiveness](https://github.com/t9md/atom-narrow/issues/50).
 - General rule: `white-space` is treated as `AND`, `|` is treated as `OR`,
+- Exception: First query on `narrow:scan` is NOT evaluated as query as described in this page.
+  - In `narrow:scan`, when you input `aaa bbb ccc` in query area.
+    - `aaa` is searched by `editor.scan` as literally, out-of-scope of query expression.
+    - `bbb ccc` is treated as query
 
 # AND: chain word separated by `white-space`
 
