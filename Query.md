@@ -1,5 +1,7 @@
 <!-- TOC START min:1 max:3 link:true update:true -->
 - [Overview](#overview)
+- [AND: chain word separated by `white-space`](#and-chain-word-separated-by-white-space)
+- [OR: chain word separated by `|`.](#or-chain-word-separated-by-)
 - [Case sensitivity](#case-sensitivity)
 - [Wildcard by `*`](#wildcard-by-)
 - [Negate by `!` starting or ending( optional ) query](#negate-by--starting-or-ending-optional--query)
@@ -17,6 +19,19 @@
 - Can chain multiple query separating by `whilte-space`.
   - e.g. `foo bar` means, select items matches `foo` **and** `bar`.
 - See also [Query expressiveness](https://github.com/t9md/atom-narrow/issues/50).
+- General rule: `white-space` is treated as `AND`, `|` is treated as `OR`,
+
+# AND: chain word separated by `white-space`
+
+- Query: `aaa bbb ccc` means, "matches item which include `aaa` **AND** `bbb` **AND** `ccc`"(no order matter).
+
+# OR: chain word separated by `|`.
+
+- Query: `aaa|bbb` matches items include `aaa` **OR** `bbb`.
+- Query: `a|b|c d` means, matches items ((`a` OR `b` OR `c`) AND `d`).
+  - General rule: `|` is treated as `OR`, white-space is always treated as `AND`.
+- Exception: When query starts or ends with `|` char, `|` is **NOT** evaluated as `OR`.
+  - e.g. `|a`, `a|`, `|a|b` , `a|b|`, `|a|b|`, all searched as-is(literally), `|` is **not** evaluated as `OR`.
 
 # Case sensitivity
 
