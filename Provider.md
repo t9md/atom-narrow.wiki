@@ -3,12 +3,9 @@
 - [`search`](#search)
 - [`atom-scan`](#atom-scan)
 - [`fold`](#fold)
-- [`git-diff`](#git-diff)
 - [`git-diff-all`](#git-diff-all)
-- [`bookmarks`](#bookmarks)
 - [`symbols`](#symbols)
 - [`project-symbols`](#project-symbols)
-- [`linter`](#linter)
 - [`select-files`](#select-files)
 
 <!-- TOC END -->
@@ -45,25 +42,11 @@
   - `narrow-ui:fold:increase-fold-level`
   - `narrow-ui:fold:decrease-fold-level`
 
-# `git-diff`
-
-![git-diff](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-git-diff.gif)
-
-- Show `git-diff` for current active-editor. Info source is core `git-diff` package.
-
 # `git-diff-all`
 
 ![git-diff-all](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-git-diff-all.gif)
 
 - Show all modified state file across project.
-- If you are comfortable with this provider, you don't need `git-diff` at all( like me ).
-
-# `bookmarks`
-
-![boorkmarks](https://raw.githubusercontent.com/t9md/t9md/cdc34f614b268515ed2daa41273c1af3710a5ae2/img/atom-narrow/provider-bookmarks.gif)
-
-- Info source is core `bookmarks` package
-- This is toy, I don't use `bookmarks` feature heavily.
 
 # `symbols`
 
@@ -77,12 +60,6 @@
 ![project-symbols](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-project-symbols.gif)
 
 - Provide project-wide symbols information by reading `tags` file.
-
-# `linter`
-
-![linter](https://raw.githubusercontent.com/t9md/t9md/b754d1adbcb3ea8801c213d6a3220c149cd07a4c/img/atom-narrow/provider-linter.gif)
-
-- Use message provided by [linter](https://atom.io/packages/linter) package.
 
 # `select-files`
 
