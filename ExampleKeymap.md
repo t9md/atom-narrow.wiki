@@ -5,7 +5,7 @@
 - If you want recover these removed keymap, paste following in you `keymap.cson`.
 
 ```coffeescript
-'atom-text-editor.narrow.narrow-editor.normal-mode.vim-mode-plus[data-grammar="source narrow"]':
+'atom-text-editor.narrow.narrow-editor.vim-mode-plus.normal-mode[data-grammar="source narrow"]':
   'o': 'narrow-ui:confirm-keep-open'
   'O': 'narrow-ui:open-here'
   'r': 'narrow-ui:toggle-auto-preview'
