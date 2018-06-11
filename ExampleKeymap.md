@@ -22,6 +22,8 @@
   'p': 'narrow-ui:move-to-previous-file-item'
 ```
 
-# [example keymap] MacOS/t9md( narrow package author )
+# User's keymap
+
+## MacOS/t9md( narrow package author )
 
 My keymap is [here](https://github.com/t9md/dotfiles/blob/master/atom/keymap.cson), it always includes tons of experiments, so not for everybobody's use.
