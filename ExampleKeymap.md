@@ -1,3 +1,9 @@
+<!-- TOC START min:1 max:3 link:true update:true -->
+- [Restore vim-mode-plus specific default keymap defined old version](#restore-vim-mode-plus-specific-default-keymap-defined-old-version)
+- [[example keymap] MacOS/t9md( narrow package author )](#example-keymap-macost9md-narrow-package-author-)
+
+<!-- TOC END -->
+
 # Restore vim-mode-plus specific default keymap defined old version
 
 - Lots of vim-mode-plus specific default keymaps are removed in v0.53.0.
@@ -15,3 +21,7 @@
   'n': 'narrow-ui:move-to-next-file-item'
   'p': 'narrow-ui:move-to-previous-file-item'
 ```
+
+# [example keymap] MacOS/t9md( narrow package author )
+
+My keymap is [here](https://github.com/t9md/dotfiles/blob/master/atom/keymap.cson), it always includes tons of experiments, so not for everybobody's use.
